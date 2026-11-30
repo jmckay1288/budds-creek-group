@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Rescue Intake Form — Budds Creek Group</title>
+<meta name="description" content="Resume Rescue intake form: tell Budds Creek Group about the job you want and the work you've done, and we'll rebuild your resume.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green:#2e6b34; --green-deep:#1e4a23; --green-soft:#e7efe2;
+    --gold:#a07d2c; --gold-light:#c9a959;
+    --cream:#fdfaf2; --paper:#f6efdd; --ink:#262019; --slate:#5b5342; --line:#d8cbb0;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: 'EB Garamond', Georgia, 'Times New Roman', serif; background:var(--cream); color:var(--ink); line-height:1.55; }
+
+  /* ---------- Hero ---------- */
+  header {
+    background:
+      radial-gradient(ellipse 60% 90% at 15% 0%, rgba(140,190,235,.28), transparent 60%),
+      radial-gradient(ellipse 50% 80% at 90% 10%, rgba(255,255,255,.10), transparent 55%),
+      linear-gradient(160deg, #2f6db3 0%, #1f4e79 45%, #14304d 100%);
+    color:#f6eeda; text-align:center; padding:64px 20px 0; position:relative; overflow:hidden;
+  }
+  .eyebrow { letter-spacing:.42em; font-size:.78rem; text-transform:uppercase; color:var(--gold-light); margin-bottom:18px; }
+  header h1 { font-family:'Cinzel', Georgia, serif; font-size:2.6rem; letter-spacing:.05em; font-weight:500; text-shadow:0 2px 14px rgba(0,0,0,.25); }
+  header .rule { display:flex; align-items:center; justify-content:center; gap:12px; margin:22px auto 20px; }
+  header .rule::before, header .rule::after { content:""; height:2px; width:88px; background:linear-gradient(90deg, transparent, var(--gold-light)); }
+  header .rule::after { background:linear-gradient(90deg, var(--gold-light), transparent); }
+  header .rule span { color:var(--gold-light); font-size:1rem; }
+  header p.tagline { font-size:1.12rem; color:#dcebf8; max-width:640px; margin:0 auto; font-style:italic; }
+  .wave { display:block; width:100%; height:48px; margin-top:40px; }
+
+  /* ---------- Body ---------- */
+  main { max-width:760px; margin:0 auto; padding:44px 20px 8px; }
+  .welcome {
+    background:var(--paper); border:1px solid var(--line); border-radius:10px;
+    padding:24px 26px; margin-bottom:30px; text-align:center; color:var(--slate);
+  }
+  .welcome strong { color:var(--green-deep); }
+  .welcome p + p { margin-top:10px; }
+
+  .form-card {
+    background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold);
+    border-radius:10px; padding:30px 28px 26px; box-shadow:0 3px 10px rgba(38,32,25,.06);
+  }
+  .rr-field { margin-bottom:20px; }
+  .rr-label { display:block; font-weight:bold; color:var(--green-deep); margin-bottom:6px; font-size:1rem; }
+  .rr-optional { font-weight:normal; color:var(--slate); font-size:.9rem; }
+  .rr-hint { color:var(--slate); font-size:.9rem; margin-top:5px; }
+  .rr-input {
+    width:100%; font-family:inherit; font-size:1rem; color:var(--ink);
+    background:var(--cream); border:1px solid var(--line); border-radius:8px; padding:10px 12px;
+  }
+  .rr-input:focus { outline:2px solid var(--gold-light); outline-offset:1px; border-color:var(--gold); }
+  textarea.rr-input { resize:vertical; }
+  .rr-error {
+    background:#fbeeee; border:1px solid #d9a3a3; color:#7a2323; border-radius:8px;
+    padding:12px 16px; margin-bottom:18px;
+  }
+  .buy-btn {
+    display:inline-block; background:var(--green); color:#f6eeda; font-family:inherit; font-weight:bold;
+    font-size:1.05rem; border-radius:999px; padding:12px 32px; border:1.5px solid var(--green); cursor:pointer;
+    transition:background .15s ease;
+  }
+  .buy-btn:hover { background:var(--green-deep); }
+  .rr-note { color:var(--slate); font-size:.92rem; margin-top:16px; text-align:center; }
+  .note { text-align:center; color:var(--slate); margin:36px auto 4px; font-style:italic; }
+
+  /* ---------- Footer ---------- */
+  .fwave { display:block; width:100%; height:38px; margin-top:44px; }
+  footer {
+    margin-top:0; background:linear-gradient(160deg, #1f4e79 0%, #14304d 100%);
+    color:#e8dfc8; text-align:center; font-size:.94rem; padding:34px 20px 40px;
+  }
+  footer .fname { font-family:'Cinzel', Georgia, serif; font-weight:500; color:#f6eeda; letter-spacing:.14em; font-size:1.02rem; margin-bottom:6px; }
+  footer a { color:var(--gold-light); text-decoration:none; }
+  footer a:hover { text-decoration:underline; }
+
+  @media (max-width:560px) {
+    header { padding-top:48px; }
+    header h1 { font-size:2rem; }
+    .wave { height:32px; margin-top:30px; }
+    .fwave { height:26px; margin-top:30px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Resume Rescue</div>
+  <h1>INTAKE FORM</h1>
+  <div class="rule"><span>&#10022;</span></div>
+  <p class="tagline">Tell us about the job you want and the work you&rsquo;ve done.</p>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,42 C200,14 400,56 600,34 C800,12 1000,52 1200,28 L1200,60 L0,60 Z" fill="rgba(125,180,230,.35)"/><path d="M0,32 C200,58 400,6 600,26 C800,46 1000,10 1200,30 L1200,60 L0,60 Z" fill="#fdfaf2"></path></svg>
+</header>
+<main>
+  <div class="welcome">
+    <p><strong>Thanks for your order — you&rsquo;re almost done.</strong> Fill in this short form and we&rsquo;ll get started on your resume.</p>
+    <p>Rather send a file? You can <strong>email your old resume</strong> to <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a> instead — just put your name in the subject line. Either way works; the form below is the fastest.</p>
+  </div>
+
+  <div class="form-card">
+    <form id="rr-form" novalidate>
+      <p class="rr-error" id="rr-error" role="alert" hidden>Please add your name and a valid email address — we need both to build and deliver your resume.</p>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-name">Full name</label>
+        <input class="rr-input" type="text" id="rr-name" name="name" autocomplete="name" data-label="Full name" required />
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-email">Email</label>
+        <input class="rr-input" type="email" id="rr-email" name="email" autocomplete="email" data-label="Email" required />
+        <p class="rr-hint">Your finished resume is delivered to this address.</p>
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-phone">Phone <span class="rr-optional">(optional)</span></label>
+        <input class="rr-input" type="tel" id="rr-phone" name="phone" autocomplete="tel" data-label="Phone" />
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-target">Target job title / industry</label>
+        <input class="rr-input" type="text" id="rr-target" name="target" data-label="Target job title / industry" placeholder="e.g. Warehouse Supervisor, medical receptionist, CDL driver…" />
+        <p class="rr-hint">The job you&rsquo;re aiming at — we match your resume&rsquo;s wording to it.</p>
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-years">Years of experience</label>
+        <select class="rr-input" id="rr-years" name="years" data-label="Years of experience">
+          <option value="">Choose one…</option>
+          <option value="0–2 years">0–2 years</option>
+          <option value="3–5 years">3–5 years</option>
+          <option value="6–10 years">6–10 years</option>
+          <option value="11–20 years">11–20 years</option>
+          <option value="More than 20 years">More than 20 years</option>
+        </select>
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-history">Your work history — or paste your old resume</label>
+        <textarea class="rr-input" id="rr-history" name="history" rows="12" data-label="Work history / pasted resume" placeholder="Employer, job title, dates, and what you did — in your own words is fine. Any numbers you remember (crew size, sales, machines, customers served) help us write stronger bullets."></textarea>
+        <p class="rr-hint">No old resume? No problem — this box is the whole reason the service exists. Sending a file instead? Email it to <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a> with your name in the subject line.</p>
+      </div>
+
+      <div class="rr-field">
+        <label class="rr-label" for="rr-notes">Anything else <span class="rr-optional">(optional)</span></label>
+        <textarea class="rr-input" id="rr-notes" name="notes" rows="4" data-label="Anything else" placeholder="Career change, a gap to explain, a specific job posting you're answering — anything that helps."></textarea>
+      </div>
+
+      <button class="buy-btn" type="submit">Send my information</button>
+      <p class="rr-note">Submitting opens your email app with everything addressed to us at admin@buddscreekgroup.com — nothing is sent until you press Send in your email.</p>
+    </form>
+  </div>
+
+  <p class="note">Already sent your information? You&rsquo;re all set — your resume is typically delivered within 2 business days. Questions: <a href="tel:+12404661244">(240) 466-1244</a>.</p>
+</main>
+<svg class="fwave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,22 C200,4 400,38 600,20 C800,2 1000,32 1200,14 L1200,40 Z" fill="#1f4e79"/></svg>
+<footer>
+  <div class="fname">BUDDS CREEK GROUP</div>
+  Resume Rescue is a service of Budds Creek Group.<br>
+  Questions? <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a> &middot; <a href="tel:+12404661244">(240) 466-1244</a>
+</footer>
+<script>
+  // RESUME RESCUE INTAKE FORM — same pattern as the Genealogy Detective
+  // Service Research Information Sheet: this page has no server, so the
+  // form composes an email in the customer's own email app, addressed to
+  // admin@buddscreekgroup.com, with every answer labeled. Nothing is sent
+  // until the customer presses Send in their email.
+  (function () {
+    var form = document.getElementById("rr-form");
+    if (!form) return;
+    var errorEl = document.getElementById("rr-error");
+
+    function val(id) {
+      var el = document.getElementById(id);
+      return el ? el.value.trim() : "";
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var name = val("rr-name");
+      var email = val("rr-email");
+      if (!name || !email || email.indexOf("@") === -1) {
+        errorEl.hidden = false;
+        (name ? document.getElementById("rr-email") : document.getElementById("rr-name")).focus();
+        return;
+      }
+      errorEl.hidden = true;
+
+      var lines = [
+        "Resume Rescue — intake form",
+        ""
+      ];
+      var fields = form.querySelectorAll("[data-label]");
+      for (var i = 0; i < fields.length; i++) {
+        var label = fields[i].getAttribute("data-label");
+        if (label === "Full name" || label === "Email") continue; // already in the header lines below
+        lines.push(label + ": " + (fields[i].value.trim() || "(not given)"));
+      }
+      lines.splice(2, 0, "Name: " + name, "Email: " + email);
+
+      window.location.href =
+        "mailto:admin@buddscreekgroup.com" +
+        "?subject=" + encodeURIComponent("Resume Rescue — Intake — " + name) +
+        "&body=" + encodeURIComponent(lines.join(String.fromCharCode(10)));
+    });
+  })();
+</script>
+<script src="https://buddscreekgroup.com/widget.js"
+        data-site="buddscreek"
+        data-endpoint="https://budds-creek-chat.buddscreek.workers.dev"
+        data-name="Budds Creek Group"
+        data-color="#2e6b34"
+        data-greeting="Welcome to Budds Creek Group! Questions about the Resume Rescue intake form? I can help."></script>
+</body>
+</html>

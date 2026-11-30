@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resume Rescue — Budds Creek Group</title>
+<meta name="description" content="Resume Rescue by Budds Creek Group: your old resume rebuilt into a modern, ATS-friendly resume for one flat $19.99 fee. Delivered by email as PDF and Word, typically within 2 business days. One revision included.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green:#2e6b34; --green-deep:#1e4a23; --green-soft:#e7efe2;
+    --gold:#a07d2c; --gold-light:#c9a959;
+    --cream:#fdfaf2; --paper:#f6efdd; --ink:#262019; --slate:#5b5342; --line:#d8cbb0;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: 'EB Garamond', Georgia, 'Times New Roman', serif; background:var(--cream); color:var(--ink); line-height:1.55; }
+
+  /* ---------- Hero ---------- */
+  header {
+    background:
+      radial-gradient(ellipse 60% 90% at 15% 0%, rgba(140,190,235,.28), transparent 60%),
+      radial-gradient(ellipse 50% 80% at 90% 10%, rgba(255,255,255,.10), transparent 55%),
+      linear-gradient(160deg, #2f6db3 0%, #1f4e79 45%, #14304d 100%);
+    color:#f6eeda; text-align:center; padding:84px 20px 0; position:relative; overflow:hidden;
+  }
+  .eyebrow { letter-spacing:.42em; font-size:.78rem; text-transform:uppercase; color:var(--gold-light); margin-bottom:20px; }
+  header h1 { font-family:'Cinzel', Georgia, serif; font-size:3.1rem; letter-spacing:.05em; font-weight:500; text-shadow:0 2px 14px rgba(0,0,0,.25); }
+  header .rule { display:flex; align-items:center; justify-content:center; gap:12px; margin:24px auto 22px; }
+  header .rule::before, header .rule::after { content:""; height:2px; width:88px; background:linear-gradient(90deg, transparent, var(--gold-light)); }
+  header .rule::after { background:linear-gradient(90deg, var(--gold-light), transparent); }
+  header .rule span { color:var(--gold-light); font-size:1rem; }
+  header p.tagline { font-size:1.18rem; color:#dcebf8; max-width:640px; margin:0 auto; font-style:italic; }
+  .wave { display:block; width:100%; height:56px; margin-top:52px; }
+
+  /* ---------- Body ---------- */
+  main { max-width:920px; margin:0 auto; padding:52px 20px 8px; }
+  .intro { text-align:center; color:var(--slate); font-size:1.06rem; max-width:680px; margin:0 auto 44px; }
+  .intro strong { color:var(--green-deep); }
+  h2.section-title { font-family:'Cinzel', Georgia, serif; font-size:1.6rem; font-weight:500; color:var(--green-deep); text-align:center; margin:52px 0 8px; }
+  .section-sub { text-align:center; color:var(--slate); max-width:620px; margin:0 auto 30px; }
+  .back-link { display:inline-block; color:var(--green); text-decoration:none; font-size:.95rem; margin-bottom:6px; }
+  .back-link:hover { text-decoration:underline; }
+
+  /* ---------- Price card ---------- */
+  .price-card {
+    background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold);
+    border-radius:10px; padding:34px 30px 30px; max-width:620px; margin:0 auto;
+    box-shadow:0 3px 10px rgba(38,32,25,.06); text-align:center;
+  }
+  .price-card .price { font-family:'Cinzel', Georgia, serif; font-size:2.6rem; color:var(--green-deep); line-height:1.1; }
+  .price-card .price-note { color:var(--slate); margin:4px 0 22px; }
+  .included { list-style:none; text-align:left; max-width:440px; margin:0 auto 26px; }
+  .included li { padding:7px 0 7px 30px; position:relative; border-bottom:1px solid var(--green-soft); }
+  .included li:last-child { border-bottom:none; }
+  .included li::before { content:"\2726"; color:var(--gold); position:absolute; left:6px; top:7px; }
+  .buy-btn {
+    display:inline-block; background:var(--green); color:#f6eeda; text-decoration:none; font-weight:bold;
+    font-size:1.08rem; border-radius:999px; padding:13px 34px; border:1.5px solid var(--green);
+    transition:background .15s ease, color .15s ease;
+  }
+  .buy-btn:hover { background:var(--green-deep); }
+  .buy-note { color:var(--slate); font-size:.92rem; margin-top:14px; }
+
+  /* ---------- Steps ---------- */
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:22px; }
+  .card {
+    background:#fff; border:1px solid var(--line); border-top:4px solid var(--gold);
+    border-radius:10px; padding:26px 20px 22px; text-align:center;
+    box-shadow:0 3px 10px rgba(38,32,25,.06);
+  }
+  .card .step-num {
+    width:46px; height:46px; margin:0 auto 14px; border-radius:50%;
+    background:var(--green-soft); border:2px solid var(--gold-light);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Cinzel', Georgia, serif; font-size:1.15rem; color:var(--green-deep);
+  }
+  .card h3 { font-family:'Cinzel', Georgia, serif; font-size:1.08rem; margin-bottom:8px; font-weight:500; color:var(--green-deep); }
+  .card p { color:var(--slate); font-size:.95rem; }
+
+  /* ---------- Honest note + FAQ ---------- */
+  .strip { margin:52px auto 6px; background:var(--paper); border:1px solid var(--line); border-radius:10px; padding:30px 26px; }
+  .strip h3 { font-family:'Cinzel', Georgia, serif; font-size:1.15rem; font-weight:500; color:var(--green-deep); margin-bottom:8px; text-align:center; }
+  .strip p { color:var(--slate); max-width:640px; margin:0 auto; text-align:center; }
+  .faq { max-width:680px; margin:0 auto; }
+  .faq .q { background:#fff; border:1px solid var(--line); border-radius:10px; padding:20px 24px; margin-bottom:14px; box-shadow:0 3px 10px rgba(38,32,25,.05); }
+  .faq .q h3 { font-family:'Cinzel', Georgia, serif; font-size:1.02rem; font-weight:500; color:var(--green-deep); margin-bottom:5px; }
+  .faq .q p { color:var(--slate); font-size:.97rem; }
+  .note { text-align:center; color:var(--slate); margin:40px auto 4px; font-style:italic; }
+
+  /* ---------- Footer ---------- */
+  .fwave { display:block; width:100%; height:38px; margin-top:44px; }
+  footer {
+    margin-top:0; background:linear-gradient(160deg, #1f4e79 0%, #14304d 100%);
+    color:#e8dfc8; text-align:center; font-size:.94rem; padding:34px 20px 40px;
+  }
+  footer .fname { font-family:'Cinzel', Georgia, serif; font-weight:500; color:#f6eeda; letter-spacing:.14em; font-size:1.02rem; margin-bottom:6px; }
+  footer a { color:var(--gold-light); text-decoration:none; }
+  footer a:hover { text-decoration:underline; }
+
+  @media (max-width:560px) {
+    header { padding-top:60px; }
+    header h1 { font-size:2.25rem; }
+    .wave { height:36px; margin-top:36px; }
+    .fwave { height:26px; margin-top:30px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">A Budds Creek Group Service</div>
+  <h1>RESUME RESCUE</h1>
+  <div class="rule"><span>&#10022;</span></div>
+  <p class="tagline">Your old resume, rebuilt modern and clean — for one flat fee.</p>
+  <svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,42 C200,14 400,56 600,34 C800,12 1000,52 1200,28 L1200,60 L0,60 Z" fill="rgba(125,180,230,.35)"/><path d="M0,32 C200,58 400,6 600,26 C800,46 1000,10 1200,30 L1200,60 L0,60 Z" fill="#fdfaf2"></path></svg>
+</header>
+<main>
+  <a class="back-link" href="https://buddscreekgroup.com">&larr; Budds Creek Group</a>
+  <p class="intro">Most resumes don&rsquo;t get rejected by a person anymore — they get filtered out by software first, or set aside in the first ten seconds a person does look. <strong>Resume Rescue</strong> takes your old resume — or just your work history in your own words — and rebuilds it into a <strong>modern, ATS-friendly resume</strong> that reads the way hiring managers and applicant tracking systems expect.</p>
+
+  <div class="price-card">
+    <div class="price">$19.99</div>
+    <p class="price-note">One flat fee. One-time payment — no subscription, no upsells.</p>
+    <ul class="included">
+      <li>A complete rebuild of your resume in a clean, modern format</li>
+      <li>ATS-friendly throughout — standard headings and plain formatting that applicant tracking systems can actually read</li>
+      <li>Your duties rewritten as accomplishments, with strong verbs and the numbers you give us</li>
+      <li>Wording matched to the job you&rsquo;re aiming at</li>
+      <li>Delivered by email as a <strong>PDF</strong> and an editable <strong>Word</strong> file</li>
+      <li><strong>One revision included</strong> — tell us what to adjust and we&rsquo;ll adjust it</li>
+    </ul>
+    <a class="buy-btn" href="https://buy.stripe.com/fZu00bgP30e5bOAgec2400v">Order Resume Rescue — $19.99</a>
+    <p class="buy-note">Secure payment through Stripe. Right after payment you&rsquo;ll be sent to the short intake form.</p>
+  </div>
+
+  <h2 class="section-title">How It Works</h2>
+  <p class="section-sub">Four steps, all by email — no accounts to create and nothing to install.</p>
+  <div class="cards">
+    <div class="card">
+      <div class="step-num">1</div>
+      <h3>Pay the Flat Fee</h3>
+      <p>One $19.99 payment through Stripe&rsquo;s secure checkout. That&rsquo;s the whole price.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">2</div>
+      <h3>Fill In the Intake Form</h3>
+      <p>Payment sends you straight to a short form: your name, the job you want, and your experience.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">3</div>
+      <h3>Send Your Old Resume</h3>
+      <p>Email your old resume file to us, or simply paste your work history into the form — either way works.</p>
+    </div>
+    <div class="card">
+      <div class="step-num">4</div>
+      <h3>Get Your New Resume</h3>
+      <p>Your rebuilt resume arrives by email as PDF and Word — typically within 2 business days.</p>
+    </div>
+  </div>
+
+  <div class="strip">
+    <h3>The Honest Part</h3>
+    <p>No resume can guarantee you a job or an interview, and any service that promises one isn&rsquo;t being straight with you. What we do guarantee is the work itself: a clean, modern, carefully written resume built from your real experience — nothing invented, nothing padded. If you change your mind before we&rsquo;ve started on your resume, write to us and we&rsquo;ll refund your $19.99 in full.</p>
+  </div>
+
+  <h2 class="section-title">Questions</h2>
+  <p class="section-sub">The ones people ask before they order.</p>
+  <div class="faq">
+    <div class="q">
+      <h3>I don&rsquo;t have an old resume. Can I still order?</h3>
+      <p>Yes. Plenty of customers start from nothing. Just write out your jobs in the intake form — employer, dates, and what you did, in your own words — and we&rsquo;ll build the resume from that.</p>
+    </div>
+    <div class="q">
+      <h3>What exactly do I receive?</h3>
+      <p>Two files by email: a PDF, ready to upload or send anywhere, and an editable Word (.docx) file, so you can tweak wording yourself later.</p>
+    </div>
+    <div class="q">
+      <h3>How long does it take?</h3>
+      <p>Typically 2 business days from when we have your information. That&rsquo;s our usual pace, not a promise — if anything about your order needs more time, we&rsquo;ll email and tell you.</p>
+    </div>
+    <div class="q">
+      <h3>What if I want something changed?</h3>
+      <p>One revision is included in the price. Reply to your delivery email with what you&rsquo;d like adjusted and we&rsquo;ll take care of it.</p>
+    </div>
+    <div class="q">
+      <h3>I&rsquo;m changing careers, or I have a gap in my work history. Can you work with that?</h3>
+      <p>Yes — mention it in the intake form. We present your real experience in its best honest light, including transferable skills from other work.</p>
+    </div>
+    <div class="q">
+      <h3>What happens to my information?</h3>
+      <p>It&rsquo;s used only to build your resume. We don&rsquo;t sell it or share it. Questions anytime: <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a>.</p>
+    </div>
+  </div>
+
+  <p class="note">Questions before you order? Call or text <a href="tel:+12404661244">(240) 466-1244</a> or write to <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a>.</p>
+</main>
+<svg class="fwave" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0,40 L0,22 C200,4 400,38 600,20 C800,2 1000,32 1200,14 L1200,40 Z" fill="#1f4e79"/></svg>
+<footer>
+  <div class="fname">BUDDS CREEK GROUP</div>
+  Resume Rescue is a service of Budds Creek Group.<br>
+  Questions? <a href="mailto:admin@buddscreekgroup.com">admin@buddscreekgroup.com</a> &middot; <a href="tel:+12404661244">(240) 466-1244</a>
+</footer>
+<script src="https://buddscreekgroup.com/widget.js"
+        data-site="buddscreek"
+        data-endpoint="https://budds-creek-chat.buddscreek.workers.dev"
+        data-name="Budds Creek Group"
+        data-color="#2e6b34"
+        data-greeting="Welcome to Budds Creek Group! Questions about Resume Rescue — price, how it works, or what to send us? I can help."></script>
+</body>
+</html>
